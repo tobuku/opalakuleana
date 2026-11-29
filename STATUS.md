@@ -15,9 +15,10 @@
 - Strengthened /appliance-removal-oahu/ — new title, service areas section, 2 new FAQs
 - Rewrote meta descriptions for homepage and /construction-debris-removal-oahu/ (CTR optimization)
 - Published blog post: "Can You Throw Electronics in the Trash in Hawaii?"
+- Clarified donation language across 4 files (FAQ, estate cleanout, appliance removal, blog post) to prevent customer confusion about free drop-offs
 
 ## In Progress
-- Nothing uncommitted or unpushed - tree is clean
+- Donation language clarifications — edited, not yet committed/pushed
 
 ## Blocked
 - Testimonials section still has placeholder text (need real reviews)
