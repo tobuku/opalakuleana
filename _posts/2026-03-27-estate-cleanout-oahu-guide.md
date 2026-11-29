@@ -29,7 +29,7 @@ It's a job that typically cannot be done in a single afternoon by one person and
 Before bringing in a junk removal service, walk through the property and identify:
 
 1. **Items to keep** Family heirlooms, legal documents, jewelry, sentimental items, financial records. These should be removed from the property before the cleanout crew arrives.
-2. **Items to sell or donate** Furniture in good condition, clothing, household goods. Consider estate sale companies, online marketplaces, or local donation centers first.
+2. **Items to sell or donate on your own** Furniture in good condition, clothing, household goods. Consider estate sale companies, online marketplaces, or local donation centers before calling a hauler.
 3. **Items to haul** Everything remaining that won't be kept, sold, or donated.
 
 The more sorting you do upfront, the smoother (and potentially less expensive) the cleanout will be.
