@@ -2,7 +2,7 @@
 layout: page
 title: "About Us - Hawaiian Owned Junk Removal"
 lead: Hawaiian owned, Oahu based, committed to serving our community with honest pricing and genuine Aloha.
-description: "ʻŌpala Kuleana is Oahu's Hawaiian-owned junk removal service since 2005. Property cleanouts, estate clearing, responsible disposal. Free estimates."
+description: "ʻŌpala Kuleana is Oahu's Hawaiian-owned junk removal service since 2025. Property cleanouts, estate clearing, responsible disposal. Free estimates."
 ---
 
 <script type="application/ld+json">
@@ -33,7 +33,7 @@ description: "ʻŌpala Kuleana is Oahu's Hawaiian-owned junk removal service sin
 
 ## Our Story
 
-Since 2005 we have worked with numerous property managers, homeowners, and businesses cleaning out properties and getting them sale-ready or rent-ready.
+Since 2025 we have worked with numerous property managers, homeowners, and businesses cleaning out properties and getting them sale-ready or rent-ready.
 
 In 2019, one of our founders lost all of their belongings in the Nanakuli brush fires. Wanting to help others but not having the resources at the time, we continued with clean outs here and there.
 
