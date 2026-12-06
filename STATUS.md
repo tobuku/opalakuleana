@@ -16,9 +16,11 @@
 - Rewrote meta descriptions for homepage and /construction-debris-removal-oahu/ (CTR optimization)
 - Published blog post: "Can You Throw Electronics in the Trash in Hawaii?"
 - Clarified donation language across 4 files (FAQ, estate cleanout, appliance removal, blog post) to prevent customer confusion about free drop-offs
+- Fixed founding year 2005 → 2025 in meta descriptions and body text (index.html, about.md, ok-junk-removal.html), added foundingDate to JSON-LD
+- Removed branch protection on main — direct push workflow restored
 
 ## In Progress
-- Donation language clarifications — edited, not yet committed/pushed
+- (none)
 
 ## Blocked
 - Testimonials section still has placeholder text (need real reviews)
