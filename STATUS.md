@@ -18,16 +18,23 @@
 - Clarified donation language across 4 files (FAQ, estate cleanout, appliance removal, blog post) to prevent customer confusion about free drop-offs
 - Fixed founding year 2005 → 2025 in meta descriptions and body text (index.html, about.md, ok-junk-removal.html), added foundingDate to JSON-LD
 - Removed branch protection on main — direct push workflow restored
+- Built 10 town pages (5 new: Honolulu, Kaneohe, Mililani, Aiea, Waipahu; 5 rewrites: Kailua, Pearl City, Kapolei, Ewa Beach, Hawaii Kai) — all live as of 2026-12-08
+- Updated hours to 7 days a week across contact.html, default.html footer, and services.html FAQ
+- Moved /service-areas/honolulu/, /service-areas/kailua/, /service-areas/kaneohe/ redirects to their respective town pages
+- Converted 5 area-tag spans to anchor links in index.html; updated footer links in default.html
 
 ## In Progress
 - (none)
 
 ## Blocked
 - Testimonials section still has placeholder text (need real reviews)
+- Kaneohe photo: convert junk-removal-kaneohe.heic to JPG, add to assets/images/, uncomment figure block in _pages/junk-removal-kaneohe.html
 
 ## Next
-- Build /junk-removal-mililani/ page
+- Add real job descriptions to figcaption tags on all 9 activated town photos (<!-- PAUL: Replace... --> comments)
 - Replace placeholder testimonials with real customer reviews
 - Monitor link equity consolidation on /services/
 - Track CTR changes on homepage and construction debris page after meta description rewrites
 - Track appliance page impressions/position for city-name queries after service areas update
+- Consider adding sticky mobile call/estimate bar (requires template work)
+- Use extra images in assets/images/ for service page content (construction debris, hoarding, commercial cleanout, yard waste, etc.)
