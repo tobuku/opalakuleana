@@ -588,6 +588,14 @@
         btn.disabled = true;
       }
     });
+    contactForm.addEventListener('submit', function () {
+      if (typeof gtag === 'function') {
+        gtag('event', 'conversion', {
+          'send_to': 'AW-18489145302/SIFcCOycuMgdENbvp_BE',
+          'transport_type': 'beacon'
+        });
+      }
+    });
   }
 
   /* ------------------------------------------
