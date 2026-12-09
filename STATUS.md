@@ -22,16 +22,20 @@
 - Updated hours to 7 days a week across contact.html, default.html footer, and services.html FAQ
 - Moved /service-areas/honolulu/, /service-areas/kailua/, /service-areas/kaneohe/ redirects to their respective town pages
 - Converted 5 area-tag spans to anchor links in index.html; updated footer links in default.html
+- Compressed all town page images to web size (100-200KB at 1200px wide)
+- Fixed Pearl City image: re-tracked as lowercase .jpg in git (was .JPG, breaking GitHub Pages Linux)
+- Converted kaneohe-junk-removal.heic to web JPG using ffmpeg; activated figure block
+- Added real figcaptions to all 10 town pages based on actual photo content
+- Blocked CLAUDE.html and STATUS.html from indexing via robots.txt
+- All 10 URLs submitted to GSC for indexing; sitemap already present from July
 
 ## In Progress
 - (none)
 
 ## Blocked
 - Testimonials section still has placeholder text (need real reviews)
-- Kaneohe photo: convert junk-removal-kaneohe.heic to JPG, add to assets/images/, uncomment figure block in _pages/junk-removal-kaneohe.html
 
 ## Next
-- Add real job descriptions to figcaption tags on all 9 activated town photos (<!-- PAUL: Replace... --> comments)
 - Replace placeholder testimonials with real customer reviews
 - Monitor link equity consolidation on /services/
 - Track CTR changes on homepage and construction debris page after meta description rewrites
