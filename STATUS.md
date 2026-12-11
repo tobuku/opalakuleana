@@ -30,15 +30,52 @@
 - All 10 URLs submitted to GSC for indexing; sitemap already present from July
 
 ## In Progress
-- (none)
+- GSC buyer-intent action plan — Phase 1 + 2 complete (2026-12-11), Phase 3 (blog posts) or Phase 4 (town page internal links) next
 
 ## Blocked
 - Testimonials section still has placeholder text (need real reviews)
 
-## Next
+## Next — GSC Buyer-Intent Action Plan (2026-12-11)
+
+### Phase 1: Title/Meta Rewrites (6 pages) - COMPLETE (14a947c, 2026-12-11)
+- [x] Mattress page — title: "Mattress & Box Spring Removal Oahu | Pearl City, Kaneohe, Kailua"; meta: add town names + "box spring"
+- [x] Construction debris page — title: "Construction Debris Removal Oahu | Mililani, Kaneohe, Pearl City"; meta: add town names
+- [x] Yard waste page — title: "Yard Waste & Green Waste Removal Oahu | Kaneohe, Kailua, Pearl City"; meta: add "green waste" + town names
+- [x] Furniture page — title: "Furniture & Couch Removal Oahu | Same-Day Pickup"; meta: add "couch" + town names
+- [x] Appliance page — meta: lead with "appliance haul away", add Honolulu
+- [x] Homepage — title: "Oahu Junk Removal | Free Estimates | ʻŌpala Kuleana" (add brand name)
+
+### Phase 2: Service Areas Sections (6 service pages) - COMPLETE (8fef717, 2026-12-11)
+- [x] Add H2 "Service Areas on Oahu" section with town names + links to town pages on: mattress, construction debris, yard waste, furniture, appliance, e-waste pages
+
+### Phase 3: Blog Posts (3 new)
+- [ ] "How to Dispose of a Mattress on Oahu" — targets hawaii/oahu mattress disposal queries (19 impr)
+- [ ] "Green Waste Disposal Options on Oahu" — targets 15+ green waste variants (40+ impr)
+- [ ] "Construction Debris Disposal Rules on Oahu" — targets construction cleanup queries
+
+### Phase 4: Internal Linking
+- [ ] Add contextual service-page links from all 10 town pages (kaneohe→mattress/yard/construction/ewaste, etc.)
+- [ ] Verify blog→service page links are in place
+- [ ] Add more visible homepage links to construction debris and storage unit pages
+
+### Phase 5: FAQ Additions (5 service pages)
+- [ ] Yard waste: "Do you pick up green waste?" + "Can you haul tree branches and stumps?"
+- [ ] Construction debris: "Do you do post-construction cleanup?"
+- [ ] Mattress: "Do you remove box springs too?"
+- [ ] Estate cleanout: "Do you clean out homes near me?"
+- [ ] Storage unit: "Can you help me vacate a storage unit?"
+
+### Phase 6: Keyword Gap Content
+- [ ] Add "Refrigerator and Freezer Removal" H2 to appliance page
+- [ ] Add "junk removal services" / "junk removal company" to homepage body copy
+- [ ] Add "old appliance removal" / "pick up old appliances" to appliance page
+
+### Phase 7: Monitor
+- [ ] Track CTR changes on homepage + construction debris after meta rewrites
+- [ ] Track appliance page impressions for city-name queries
+- [ ] Monitor "opala" navigational query bleed (700+ impressions, not our customers)
+
+### Other Pending
 - Replace placeholder testimonials with real customer reviews
-- Monitor link equity consolidation on /services/
-- Track CTR changes on homepage and construction debris page after meta description rewrites
-- Track appliance page impressions/position for city-name queries after service areas update
-- Consider adding sticky mobile call/estimate bar (requires template work)
-- Use extra images in assets/images/ for service page content (construction debris, hoarding, commercial cleanout, yard waste, etc.)
+- Consider adding sticky mobile call/estimate bar
+- Use extra images in assets/images/ for service page content
