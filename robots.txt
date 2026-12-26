@@ -1,6 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /CLAUDE.html
-Disallow: /STATUS.html
 
 Sitemap: https://opalakuleana.com/sitemap.xml

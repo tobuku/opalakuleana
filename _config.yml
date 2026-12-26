@@ -22,7 +22,11 @@ plugins:
   - jekyll-redirect-from
 
 # Exclude from processing
+# CLAUDE.md and STATUS.md are project-internal notes - excluded so Jekyll does
+# not publish them as pages or include them in the sitemap.
 exclude:
+  - CLAUDE.md
+  - STATUS.md
   - .gitignore
   - .sass-cache/
   - .jekyll-cache/
