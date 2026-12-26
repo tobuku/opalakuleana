@@ -160,80 +160,33 @@
   });
 
   /* ------------------------------------------
-     CONTACT FORM: AJAX submission
-     - Intercepts submit, posts to Formspree via fetch
-     - On success: shows success message, fires
-       GA4 generate_lead + AW conversion
-     - On failure: shows error message, restores
-       button and keeps user data
-     Key events to mark in GA4: generate_lead
+     CONTACT FORM: normal browser POST to Formspree
+     - Browser submits directly; no fetch intercept
+     - Button disabled after first click to block
+       double-submit before page navigates away
+     - Google Ads conversion fires on submit
   ------------------------------------------ */
   document.querySelectorAll('.contact-form-el').forEach(function (form) {
+    var submitted = false;
+
     form.addEventListener('submit', function (e) {
-      e.preventDefault();
+      /* Guard: block any subsequent submit before navigation completes */
+      if (submitted) { e.preventDefault(); return; }
+      submitted = true;
 
-      var btn         = form.querySelector('[type="submit"]');
-
-      /* Guard against double-submit (e.g. rapid double-click) */
-      if (btn && btn.disabled) return;
-
-      var successMsg  = form.parentElement.querySelector('.form-success');
-      var errorMsg    = form.parentElement.querySelector('.form-error');
-      var originalHTML = btn ? btn.innerHTML : '';
-
-      /* Sending state */
+      var btn = form.querySelector('[type="submit"]');
       if (btn) {
-        btn.innerHTML = 'Sending...';
-        btn.disabled  = true;
+        btn.textContent = 'Sending...';
+        btn.disabled    = true;
       }
-      if (successMsg) successMsg.style.display = 'none';
-      if (errorMsg)   errorMsg.style.display   = 'none';
 
-      fetch(form.action, {
-        method:  'POST',
-        body:    new FormData(form),
-        headers: { 'Accept': 'application/json' }
-      })
-      .then(function (response) {
-        if (response.ok) {
-          /* Success: show message, reset form */
-          if (successMsg) successMsg.style.display = 'block';
-          form.reset();
-
-          /* Restore button with confirmation label */
-          if (btn) {
-            btn.innerHTML = 'Sent - we\'ll be in touch!';
-            btn.disabled  = true;
-          }
-
-          /* Fire GA4 generate_lead - only fires after Formspree confirms delivery */
-          if (typeof gtag === 'function') {
-            gtag('event', 'generate_lead', {
-              'page_path': window.location.pathname
-            });
-            /* Fire Google Ads form conversion */
-            gtag('event', 'conversion', {
-              'send_to': 'AW-18489145302/SIFcCOycuMgdENbvp_BE',
-              'transport_type': 'beacon'
-            });
-          }
-        } else {
-          /* Formspree returned an error status */
-          if (errorMsg) errorMsg.style.display = 'block';
-          if (btn) {
-            btn.innerHTML = originalHTML;
-            btn.disabled  = false;
-          }
-        }
-      })
-      .catch(function () {
-        /* Network error - keep user data, show error */
-        if (errorMsg) errorMsg.style.display = 'block';
-        if (btn) {
-          btn.innerHTML = originalHTML;
-          btn.disabled  = false;
-        }
-      });
+      /* Fire Google Ads form conversion */
+      if (typeof gtag === 'function') {
+        gtag('event', 'conversion', {
+          'send_to': 'AW-18489145302/SIFcCOycuMgdENbvp_BE',
+          'transport_type': 'beacon'
+        });
+      }
     });
   });
 
