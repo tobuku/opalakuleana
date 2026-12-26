@@ -37,11 +37,6 @@
   <!-- Main CSS -->
   <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/main.css">
 
-  <!-- Google Preferred Sources button -->
-  <script async src="https://news.google.com/swg/js/v1/publisher.js"></script>
-  <style>
-    .nav-mobile-pref-source { display: flex; justify-content: center; }
-  </style>
 </head>
 <body>
 
@@ -52,7 +47,10 @@
   <nav class="site-nav" id="site-nav" role="navigation" aria-label="Main navigation">
     <div class="nav-inner">
       <a href="{{ site.baseurl }}/" class="nav-logo" aria-label="ʻŌpala Kuleana Home">
-        <img src="{{ site.baseurl }}/assets/images/ok-logo-flat.png" alt="ʻŌpala Kuleana logo" class="nav-logo-img" width="600" height="397">
+        <picture>
+          <source srcset="{{ site.baseurl }}/assets/images/ok-logo-flat.webp" type="image/webp">
+          <img src="{{ site.baseurl }}/assets/images/ok-logo-flat.png" alt="ʻŌpala Kuleana logo" class="nav-logo-img" width="600" height="397">
+        </picture>
       </a>
 
       <ul class="nav-links" role="list">
@@ -82,7 +80,6 @@
     <a href="{{ site.baseurl }}/about/">About Us</a>
     <a href="{{ site.baseurl }}/contact/">Contact Us</a>
     <a href="{{ site.baseurl }}/resources/">Resources</a>
-    <div class="nav-mobile-pref-source" google-add-preferred-source-btn></div>
     <a href="tel:808-536-6075" class="btn btn-outline btn-lg" style="border-color:rgba(255,255,255,0.5); color:white;">Ph. 808-536-6075</a>
     <a href="{{ site.baseurl }}/contact/" class="btn btn-primary btn-lg">Get Free Estimate</a>
   </div>
@@ -97,7 +94,10 @@
 
         <div class="footer-brand">
           <a href="{{ site.baseurl }}/" class="footer-logo">
-            <img src="{{ site.baseurl }}/assets/images/ok-logo-flat.png" alt="" class="footer-logo-img" aria-hidden="true" width="600" height="397">
+            <picture>
+              <source srcset="{{ site.baseurl }}/assets/images/ok-logo-flat.webp" type="image/webp">
+              <img src="{{ site.baseurl }}/assets/images/ok-logo-flat.png" alt="" class="footer-logo-img" aria-hidden="true" width="600" height="397">
+            </picture>
           </a>
           <p class="footer-tagline">Your ʻŌpala is Our Kuleana.</p>
           <p>Locally owned and operated junk removal service serving all of Oahu, Hawaii. We haul furniture, appliances, debris, and more free estimates, no hidden fees.</p>
