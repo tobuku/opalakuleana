@@ -350,6 +350,11 @@ button { font-family: var(--ff-sans); }
   gap: 14px;
 }
 
+/* Nav CTA button visible by default regardless of JS or GSAP state */
+.nav-cta .btn {
+  opacity: 1;
+}
+
 .nav-phone {
   display: inline-flex;
   align-items: center;
@@ -422,6 +427,7 @@ button { font-family: var(--ff-sans); }
 
 .nav-mobile .btn {
   margin-top: 8px;
+  opacity: 1; /* visible by default regardless of JS or GSAP state */
 }
 
 .nav-mobile-close {

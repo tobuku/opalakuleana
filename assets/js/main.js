@@ -54,7 +54,7 @@
 
     if (!reducedMotion && typeof gsap !== 'undefined') {
       gsap.fromTo(mobileNav, { opacity: 0 }, { opacity: 1, duration: 0.28, ease: 'power2.out' });
-      gsap.from('.nav-mobile a, .nav-mobile .btn', {
+      gsap.from('.nav-mobile a', {
         y: 22,
         opacity: 0,
         stagger: 0.06,
@@ -127,7 +127,6 @@
   function initNavEntrance() {
     var navLogo  = document.querySelector('.nav-logo');
     var navItems = document.querySelectorAll('.nav-links li');
-    var navCta   = document.querySelector('.nav-cta .btn-primary');
 
     if (!navLogo) return;
 
@@ -142,10 +141,6 @@
         duration: 0.4,
         ease: 'power2.out'
       }, '-=0.3');
-    }
-
-    if (navCta) {
-      tl.from(navCta, { scale: 0.85, opacity: 0, duration: 0.4, ease: 'back.out(2)' }, '-=0.2');
     }
   }
 
