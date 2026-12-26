@@ -2044,6 +2044,13 @@ textarea.form-control {
 /* ==========================================
    RESPONSIVE
    ========================================== */
+@media (max-width: 1200px) {
+  .nav-links { gap: 18px; }
+  .nav-links a { font-size: 0.82rem; }
+  .nav-phone { font-size: 0.8rem; padding: 7px 12px; }
+  .nav-cta { gap: 10px; }
+}
+
 @media (max-width: 1100px) {
   .footer-grid {
     grid-template-columns: 1fr 1fr;
@@ -2064,13 +2071,17 @@ textarea.form-control {
   .pricing-text .section-header { text-align: center; }
 }
 
-@media (max-width: 768px) {
-  :root { --nav-h: 62px; }
-
+/* Nav switches to hamburger below 1024px to fit 5 desktop nav items */
+@media (max-width: 1023px) {
   .nav-links, .nav-cta .btn:not(.nav-hamburger) { display: none; }
   .nav-cta .btn.btn-sm { display: none; }
   .nav-phone { display: none; }
   .nav-hamburger { display: flex; }
+}
+
+@media (max-width: 768px) {
+  :root { --nav-h: 62px; }
+
 
   .service-blocks { grid-template-columns: 1fr; }
 

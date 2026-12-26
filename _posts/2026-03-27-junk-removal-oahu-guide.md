@@ -3,6 +3,8 @@ layout: post
 title: "Junk Removal in Oahu: What Every Homeowner Should Know"
 description: "A complete guide to junk removal in Oahu, Hawaii. Learn about costs, what to expect, and how to find a reliable local service for your home or business."
 author: ʻŌpala Kuleana
+redirect_from:
+  - /2026/07/09/best-junk-removal-oahu.html
 date: 2026-03-27
 image: /assets/images/junk-removal-oahu-guide-1200.jpg
 ---
