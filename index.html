@@ -122,7 +122,22 @@ description: "Oahu's trusted junk removal since 2025. Furniture, appliances, con
   <!-- Truck photo background -->
   <div class="hero-bg-truck" aria-hidden="true">
     <picture>
-      <img src="{{ site.baseurl }}/assets/images/ok-junk-removal-truck.JPG" alt="OK Junk Removal truck parked with palm trees on Oahu" width="1600" height="1200" fetchpriority="high">
+      <!-- Mobile portrait crop (phones up to 767px) -->
+      <source
+        media="(max-width: 767px)"
+        srcset="{{ site.baseurl }}/assets/images/ok-junk-removal-truck-mobile.webp"
+        type="image/webp">
+      <!-- Desktop WebP with responsive sizes -->
+      <source
+        srcset="{{ site.baseurl }}/assets/images/ok-junk-removal-truck-1200.webp 1200w,
+                {{ site.baseurl }}/assets/images/ok-junk-removal-truck-1600.webp 1600w,
+                {{ site.baseurl }}/assets/images/ok-junk-removal-truck-2000.webp 2000w"
+        sizes="100vw"
+        type="image/webp">
+      <!-- JPEG fallback -->
+      <img src="{{ site.baseurl }}/assets/images/ok-junk-removal-truck.JPG"
+           alt="OK Junk Removal truck parked with palm trees on Oahu"
+           width="1600" height="1200" fetchpriority="high">
     </picture>
   </div>
 
@@ -789,7 +804,7 @@ description: "Oahu's trusted junk removal since 2025. Furniture, appliances, con
       <!-- Form -->
       <div class="contact-form reveal">
         <!-- SETUP: Sign up at formspree.io and replace FORM_ID_HERE with your form ID -->
-        <form action="https://formspree.io/f/mzdyrkgd" method="POST" class="contact-form-el" novalidate>
+        <form action="https://formspree.io/f/mzdyrkgd" method="POST" class="contact-form-el">
           <input type="hidden" name="_subject" value="New Estimate Request ʻŌpala Kuleana">
           <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
 
