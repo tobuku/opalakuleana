@@ -115,8 +115,8 @@ permalink: /contact/
           </div>
 
           <div class="form-group">
-            <label class="form-label" for="phone">Phone Number</label>
-            <input class="form-control" type="tel" id="phone" name="phone" placeholder="(808) 555-0000" autocomplete="tel">
+            <label class="form-label" for="phone" id="phone-label">Phone Number</label>
+            <input class="form-control" type="tel" id="phone" name="phone" placeholder="(808) 555-0000" autocomplete="tel" inputmode="tel">
           </div>
 
           <div class="form-group">
@@ -177,6 +177,13 @@ permalink: /contact/
 
           <p class="form-note">We respond within 24 hours, 7 days a week. No spam, no sharing your info ever.</p>
         </form>
+
+        <div class="form-success" style="display:none; padding:16px 20px; background:#e8f5ec; border:1px solid #2e7d45; border-radius:8px; color:#1a5c2a; font-weight:500; margin-top:16px;">
+          Request sent. We&rsquo;ll get back to you within 24 hours to schedule your free estimate.
+        </div>
+        <div class="form-error" style="display:none; padding:16px 20px; background:#fef2f2; border:1px solid #dc2626; border-radius:8px; color:#991b1b; margin-top:16px;">
+          Something went wrong sending your request. Please call us directly at <a href="tel:808-536-6075" style="color:#991b1b; font-weight:600;">808-536-6075</a> and we&rsquo;ll get you scheduled.
+        </div>
       </div>
 
     </div>
@@ -185,15 +192,36 @@ permalink: /contact/
 
 <script>
 document.addEventListener('DOMContentLoaded', function() {
-  var phoneRadio = document.getElementById('contact-phone');
-  var emailRadio = document.getElementById('contact-email');
+  var phoneRadio    = document.getElementById('contact-phone');
+  var emailRadio    = document.getElementById('contact-email');
   var callbackGroup = document.getElementById('callback-time-group');
-  if (phoneRadio && emailRadio && callbackGroup) {
+  var phoneInput    = document.getElementById('phone');
+  var phoneLabel    = document.getElementById('phone-label');
+
+  function requirePhone() {
+    if (!phoneInput) return;
+    phoneInput.required = true;
+    if (phoneLabel) {
+      phoneLabel.innerHTML = 'Phone Number <span aria-hidden="true" style="color:var(--c-accent)">*</span>';
+    }
+    if (callbackGroup) callbackGroup.style.display = '';
+  }
+
+  function unrequirePhone() {
+    if (!phoneInput) return;
+    phoneInput.required = false;
+    if (phoneLabel) {
+      phoneLabel.innerHTML = 'Phone Number';
+    }
+    if (callbackGroup) callbackGroup.style.display = 'none';
+  }
+
+  if (phoneRadio && emailRadio) {
     phoneRadio.addEventListener('change', function() {
-      callbackGroup.style.display = this.checked ? '' : 'none';
+      if (this.checked) requirePhone();
     });
     emailRadio.addEventListener('change', function() {
-      callbackGroup.style.display = this.checked ? 'none' : '';
+      if (this.checked) unrequirePhone();
     });
   }
 });

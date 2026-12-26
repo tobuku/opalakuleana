@@ -135,25 +135,106 @@
   });
 
   /* ------------------------------------------
-     CONTACT FORM: button state
+     PHONE CLICK TRACKING
+     Sends a GA4 phone_click event with page path
+     and the location of the link (header, hero,
+     body, footer). Fires on every tel: link tap.
+     Key events to mark in GA4: phone_click
   ------------------------------------------ */
-  var contactForm = document.querySelector('.contact-form-el');
-  if (contactForm) {
-    contactForm.addEventListener('submit', function () {
-      var btn = contactForm.querySelector('[type="submit"]');
+  document.querySelectorAll('a[href^="tel:"]').forEach(function (link) {
+    link.addEventListener('click', function () {
+      if (typeof gtag !== 'function') return;
+      var location = 'body';
+      if (link.closest('.site-nav, .nav-mobile')) {
+        location = 'header';
+      } else if (link.closest('.hero')) {
+        location = 'hero';
+      } else if (link.closest('.site-footer')) {
+        location = 'footer';
+      }
+      gtag('event', 'phone_click', {
+        'page_path': window.location.pathname,
+        'link_location': location
+      });
+    });
+  });
+
+  /* ------------------------------------------
+     CONTACT FORM: AJAX submission
+     - Intercepts submit, posts to Formspree via fetch
+     - On success: shows success message, fires
+       GA4 generate_lead + AW conversion
+     - On failure: shows error message, restores
+       button and keeps user data
+     Key events to mark in GA4: generate_lead
+  ------------------------------------------ */
+  document.querySelectorAll('.contact-form-el').forEach(function (form) {
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      var btn         = form.querySelector('[type="submit"]');
+
+      /* Guard against double-submit (e.g. rapid double-click) */
+      if (btn && btn.disabled) return;
+
+      var successMsg  = form.parentElement.querySelector('.form-success');
+      var errorMsg    = form.parentElement.querySelector('.form-error');
+      var originalHTML = btn ? btn.innerHTML : '';
+
+      /* Sending state */
       if (btn) {
-        btn.textContent = 'Sending...';
-        btn.disabled = true;
+        btn.innerHTML = 'Sending...';
+        btn.disabled  = true;
       }
+      if (successMsg) successMsg.style.display = 'none';
+      if (errorMsg)   errorMsg.style.display   = 'none';
+
+      fetch(form.action, {
+        method:  'POST',
+        body:    new FormData(form),
+        headers: { 'Accept': 'application/json' }
+      })
+      .then(function (response) {
+        if (response.ok) {
+          /* Success: show message, reset form */
+          if (successMsg) successMsg.style.display = 'block';
+          form.reset();
+
+          /* Restore button with confirmation label */
+          if (btn) {
+            btn.innerHTML = 'Sent - we\'ll be in touch!';
+            btn.disabled  = true;
+          }
+
+          /* Fire GA4 generate_lead - only fires after Formspree confirms delivery */
+          if (typeof gtag === 'function') {
+            gtag('event', 'generate_lead', {
+              'page_path': window.location.pathname
+            });
+            /* Fire Google Ads form conversion */
+            gtag('event', 'conversion', {
+              'send_to': 'AW-18489145302/SIFcCOycuMgdENbvp_BE',
+              'transport_type': 'beacon'
+            });
+          }
+        } else {
+          /* Formspree returned an error status */
+          if (errorMsg) errorMsg.style.display = 'block';
+          if (btn) {
+            btn.innerHTML = originalHTML;
+            btn.disabled  = false;
+          }
+        }
+      })
+      .catch(function () {
+        /* Network error - keep user data, show error */
+        if (errorMsg) errorMsg.style.display = 'block';
+        if (btn) {
+          btn.innerHTML = originalHTML;
+          btn.disabled  = false;
+        }
+      });
     });
-    contactForm.addEventListener('submit', function () {
-      if (typeof gtag === 'function') {
-        gtag('event', 'conversion', {
-          'send_to': 'AW-18489145302/SIFcCOycuMgdENbvp_BE',
-          'transport_type': 'beacon'
-        });
-      }
-    });
-  }
+  });
 
 })();

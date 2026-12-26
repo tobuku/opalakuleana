@@ -37,11 +37,6 @@
   <!-- Main CSS -->
   <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/main.css">
 
-  <!-- Google Preferred Sources button -->
-  <script async src="https://news.google.com/swg/js/v1/publisher.js"></script>
-  <style>
-    .nav-mobile-pref-source { display: flex; justify-content: center; }
-  </style>
 </head>
 <body>
 
@@ -52,14 +47,18 @@
   <nav class="site-nav" id="site-nav" role="navigation" aria-label="Main navigation">
     <div class="nav-inner">
       <a href="{{ site.baseurl }}/" class="nav-logo" aria-label="ʻŌpala Kuleana Home">
-        <img src="{{ site.baseurl }}/assets/images/ok-logo-flat.png" alt="ʻŌpala Kuleana logo" class="nav-logo-img" width="600" height="397">
+        <picture>
+          <source srcset="{{ site.baseurl }}/assets/images/ok-logo-flat.webp" type="image/webp">
+          <img src="{{ site.baseurl }}/assets/images/ok-logo-flat.png" alt="ʻŌpala Kuleana logo" class="nav-logo-img" width="600" height="397">
+        </picture>
       </a>
 
       <ul class="nav-links" role="list">
         <li><a href="{{ site.baseurl }}/services/"{% if page.url == '/services/' %} aria-current="page"{% endif %}>Services</a></li>
+        <li><a href="{{ site.baseurl }}/estate-cleanout-oahu/"{% if page.url == '/estate-cleanout-oahu/' %} aria-current="page"{% endif %}>Estate Cleanouts</a></li>
+        <li><a href="{{ site.baseurl }}/construction-debris-removal-oahu/"{% if page.url == '/construction-debris-removal-oahu/' %} aria-current="page"{% endif %}>Construction Debris</a></li>
         <li><a href="{{ site.baseurl }}/about/"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About Us</a></li>
         <li><a href="{{ site.baseurl }}/contact/"{% if page.url == '/contact/' %} aria-current="page"{% endif %}>Contact Us</a></li>
-        <li><a href="{{ site.baseurl }}/resources/"{% if page.url == '/resources/' %} aria-current="page"{% endif %}>Resources</a></li>
       </ul>
 
       <div class="nav-cta">
@@ -79,10 +78,11 @@
     <button class="nav-mobile-close" aria-label="Close navigation menu">&times;</button>
     <a href="{{ site.baseurl }}/">Home</a>
     <a href="{{ site.baseurl }}/services/">Services</a>
+    <a href="{{ site.baseurl }}/estate-cleanout-oahu/">Estate Cleanouts</a>
+    <a href="{{ site.baseurl }}/construction-debris-removal-oahu/">Construction Debris</a>
     <a href="{{ site.baseurl }}/about/">About Us</a>
     <a href="{{ site.baseurl }}/contact/">Contact Us</a>
     <a href="{{ site.baseurl }}/resources/">Resources</a>
-    <div class="nav-mobile-pref-source" google-add-preferred-source-btn></div>
     <a href="tel:808-536-6075" class="btn btn-outline btn-lg" style="border-color:rgba(255,255,255,0.5); color:white;">Ph. 808-536-6075</a>
     <a href="{{ site.baseurl }}/contact/" class="btn btn-primary btn-lg">Get Free Estimate</a>
   </div>
@@ -97,21 +97,24 @@
 
         <div class="footer-brand">
           <a href="{{ site.baseurl }}/" class="footer-logo">
-            <img src="{{ site.baseurl }}/assets/images/ok-logo-flat.png" alt="" class="footer-logo-img" aria-hidden="true" width="600" height="397">
+            <picture>
+              <source srcset="{{ site.baseurl }}/assets/images/ok-logo-flat.webp" type="image/webp">
+              <img src="{{ site.baseurl }}/assets/images/ok-logo-flat.png" alt="" class="footer-logo-img" aria-hidden="true" width="600" height="397">
+            </picture>
           </a>
           <p class="footer-tagline">Your ʻŌpala is Our Kuleana.</p>
-          <p>Locally owned and operated junk removal service serving all of Oahu, Hawaii. We haul furniture, appliances, debris, and more free estimates, no hidden fees.</p>
+          <p>Locally owned and operated junk removal service serving all of Oahu, Hawaii. We haul furniture, appliances, construction debris, and more. Free estimates, no hidden fees.</p>
           {% if site.email %}<a href="mailto:{{ site.email }}" class="footer-email">{{ site.email }}</a>{% endif %}
         </div>
 
         <div class="footer-col">
           <h4>Services</h4>
           <ul class="footer-links">
+            <li><a href="{{ site.baseurl }}/estate-cleanout-oahu/">Estate Cleanouts</a></li>
+            <li><a href="{{ site.baseurl }}/construction-debris-removal-oahu/">Construction Debris</a></li>
             <li><a href="{{ site.baseurl }}/furniture-removal-oahu/">Furniture Removal</a></li>
             <li><a href="{{ site.baseurl }}/appliance-removal-oahu/">Appliance Removal</a></li>
             <li><a href="{{ site.baseurl }}/ewaste-electronics-removal-oahu/">E-Waste &amp; Electronics</a></li>
-            <li><a href="{{ site.baseurl }}/construction-debris-removal-oahu/">Construction Debris</a></li>
-            <li><a href="{{ site.baseurl }}/estate-cleanout-oahu/">Estate Cleanouts</a></li>
             <li><a href="{{ site.baseurl }}/mattress-removal-oahu/">Mattress Removal</a></li>
             <li><a href="{{ site.baseurl }}/services/"><strong style="color:rgba(255,255,255,0.8)">View All Services →</strong></a></li>
           </ul>
@@ -177,6 +180,7 @@
         </div>
         <div class="footer-bottom-links">
           <a href="{{ site.baseurl }}/about/">About</a>
+          <a href="{{ site.baseurl }}/ok-junk-removal/">OK Junk Removal</a>
           <a href="{{ site.baseurl }}/contact/">Contact</a>
           <a href="{{ site.baseurl }}/resources/">Resources</a>
         </div>

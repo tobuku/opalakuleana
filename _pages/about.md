@@ -67,6 +67,10 @@ What many people don't realize is we are there to help them during very importan
 
 What we want people to feel is like they have made a new friend who specializes in junk removal - instead of that sinking feeling when you spend your money and walk away regretting it. We want to leave them with a good memory of a good experience.
 
+## About Our Name and Trucks
+
+If you've seen our truck around Oahu, it probably says "OK Junk Removal" on the door. That's our working name - short, easy to read on the side of a truck. The full name, ʻŌpala Kuleana, is Hawaiian and means roughly "our responsibility to remove rubbish." [Learn more about the name and what it means to us](/ok-junk-removal/).
+
 ## Why We're Different
 
 Choosing us means having someone who was born and raised here on your team. We're Hawaiian owned, based on Oahu, and committed to serving our community with honest pricing, dependable service, and genuine Aloha. We're not a corporate national chain, but we give that corporate national-level experience.
