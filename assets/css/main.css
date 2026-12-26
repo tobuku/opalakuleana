@@ -590,6 +590,11 @@ button { font-family: var(--ff-sans); }
   margin-bottom: 44px;
 }
 
+/* Buttons must be visible by default regardless of JS or GSAP state */
+.hero-actions .btn {
+  opacity: 1;
+}
+
 .hero-trust {
   display: flex;
   gap: 20px;

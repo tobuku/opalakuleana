@@ -157,7 +157,6 @@
     var heroLines   = document.querySelectorAll('.hero-title-line');
     var heroTagline = document.querySelector('.hero-tagline');
     var heroSub     = document.querySelector('.hero-subtitle');
-    var heroActions = document.querySelector('.hero-actions');
     var trustItems  = document.querySelectorAll('.trust-item');
     var heroCard    = document.querySelector('.hero-card');
 
@@ -188,16 +187,6 @@
 
     if (heroSub) {
       tl.from(heroSub, { y: 26, opacity: 0, duration: 0.6, ease: 'power2.out' }, '-=0.4');
-    }
-
-    if (heroActions && heroActions.children.length) {
-      tl.from(heroActions.children, {
-        y: 24,
-        opacity: 0,
-        duration: 0.52,
-        stagger: 0.11,
-        ease: 'back.out(1.6)'
-      }, '-=0.38');
     }
 
     if (trustItems.length) {
