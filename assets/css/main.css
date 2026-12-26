@@ -154,7 +154,7 @@ button { font-family: var(--ff-sans); }
   font-weight: 700;
   cursor: pointer;
   border: 2px solid transparent;
-  transition: all 0.25s ease;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
   white-space: nowrap;
   text-decoration: none;
   line-height: 1;
@@ -395,7 +395,7 @@ button { font-family: var(--ff-sans); }
   height: 2px;
   background: var(--c-white);
   border-radius: 2px;
-  transition: all 0.3s;
+  transition: background-color 0.3s;
 }
 
 /* Mobile Nav Overlay */
@@ -409,7 +409,6 @@ button { font-family: var(--ff-sans); }
   align-items: center;
   justify-content: center;
   gap: 28px;
-  opacity: 0;
 }
 
 .nav-mobile.open { display: flex; }
@@ -1254,7 +1253,7 @@ button { font-family: var(--ff-sans); }
   font-weight: 500;
   color: var(--c-text);
   text-decoration: none;
-  transition: all 0.2s;
+  transition: border-color 0.2s, color 0.2s, box-shadow 0.2s, transform 0.2s;
 }
 
 .area-tag::before {
@@ -1340,7 +1339,16 @@ button { font-family: var(--ff-sans); }
 
 .faq-answer {
   overflow: hidden;
-  height: 0;
+}
+
+/* When JS is active, start closed and transition open */
+.js-ready .faq-answer {
+  max-height: 0;
+  transition: max-height 0.3s ease;
+}
+
+.js-ready .faq-item.open .faq-answer {
+  max-height: 500px;
 }
 
 .faq-answer-inner {
@@ -2141,44 +2149,8 @@ textarea.form-control {
 }
 
 /* ==========================================
-   LOGO OVERLAY / GSAP ACCENT DECORATIONS
+   LOGO WATERMARK DECORATIONS
    ========================================== */
-
-/* Decorative logo watermark for section backgrounds */
-.section-logo-overlay {
-  position: absolute;
-  pointer-events: none;
-  user-select: none;
-  z-index: 0;
-  opacity: 0;
-  border-radius: var(--r-md);
-}
-
-/* Floating logo accent used in Why Us and other sections */
-.logo-accent-float {
-  display: block;
-  width: 120px;
-  height: auto;
-  border-radius: var(--r-md);
-  opacity: 0.06;
-  position: absolute;
-  pointer-events: none;
-  user-select: none;
-}
-
-/* CTA banner logo overlay - pulsing glow effect */
-.cta-logo-glow {
-  position: relative;
-  display: inline-block;
-}
-.cta-logo-glow::after {
-  content: '';
-  position: absolute;
-  inset: -8px;
-  border-radius: var(--r-md);
-  background: radial-gradient(circle, rgba(100,194,122,0.25) 0%, transparent 70%);
-  z-index: -1;
-}
 
 /* Service section watermark overlay */
 #services { position: relative; overflow: hidden; }
