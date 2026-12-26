@@ -173,6 +173,10 @@
       e.preventDefault();
 
       var btn         = form.querySelector('[type="submit"]');
+
+      /* Guard against double-submit (e.g. rapid double-click) */
+      if (btn && btn.disabled) return;
+
       var successMsg  = form.parentElement.querySelector('.form-success');
       var errorMsg    = form.parentElement.querySelector('.form-error');
       var originalHTML = btn ? btn.innerHTML : '';
