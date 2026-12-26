@@ -35,6 +35,8 @@
 - CLAUDE.md and STATUS.md excluded from Jekyll build and sitemap via _config.yml
 - Replaced 3.9 MB hero truck photo with optimized WebP srcset: mobile portrait crop 71 KB, desktop WebP 100-216 KB, JPEG fallback 171 KB (2026-12-25)
 - Phase 1-4 lead capture + SEO: GA4 phone_click tracking (4 locations), AJAX form submission with generate_lead + AW conversion, double-submit guard, same-day policy standardized, place names removed (22 pages), service order fixed (Estate Cleanouts first), hero label contrast fixed (WCAG AA), internal links added (estate guide, commercial, hot tub on Honolulu page) — 190/190 Puppeteer tests passed (2026-12-25)
+- Fixed page title pipe-separator bug: jekyll-seo-tag markdownify strips | characters; replaced with - in 13 pages (homepage, 10 city pages, furniture, ok-junk-removal) -- live titles verified (2026-12-25)
+- Added /dirt-rock-concrete-hauling-oahu/ service page; cross-links from construction-debris, renovation, yard-waste, services grid (2026-12-25)
 
 ## In Progress
 - GSC buyer-intent action plan — Phase 1 + 2 complete (2026-12-11), Phase 3 (blog posts) or Phase 4 (town page internal links) next
