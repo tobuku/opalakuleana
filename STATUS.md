@@ -28,14 +28,32 @@
 - Added real figcaptions to all 10 town pages based on actual photo content
 - Blocked CLAUDE.html and STATUS.html from indexing via robots.txt
 - All 10 URLs submitted to GSC for indexing; sitemap already present from July
+- Removed GSAP entirely — all animations replaced with plain CSS/JS (2026-12-25)
+- Fixed hero CTA buttons, nav CTA, and mobile menu buttons invisible after page load
+- Fixed FAQ aria-expanded not updating on open/close — now correctly "true"/"false"
+- Removed novalidate from contact form and homepage form — required fields now enforced
+- CLAUDE.md and STATUS.md excluded from Jekyll build and sitemap via _config.yml
+- Replaced 3.9 MB hero truck photo with optimized WebP srcset: mobile portrait crop 71 KB, desktop WebP 100-216 KB, JPEG fallback 171 KB (2026-12-25)
 
 ## In Progress
 - GSC buyer-intent action plan — Phase 1 + 2 complete (2026-12-11), Phase 3 (blog posts) or Phase 4 (town page internal links) next
 
 ## Blocked
-- Testimonials section still has placeholder text (need real reviews)
+- Testimonials section still has placeholder text (need real reviews from Neal)
 
-## Next — GSC Buyer-Intent Action Plan (2026-12-11)
+## Next
+
+### 1. Google Reviews on the Homepage
+- Replace placeholder testimonial cards (Maria K., David L., Sarah M.) with real customer reviews
+- Neal to supply review text, reviewer first name, and location
+- Optional: embed Google review widget or link to Google Maps listing
+
+### 2. Big Website Prompt — remaining items
+- See "Fix opalakuleana.com: lost leads, exposed files, speed and search" for full scope
+- Speed: page speed audit (LCP, CLS, TBT) — hero image improved, further gains possible
+- Search: GSC phases 3-7 below
+
+### GSC Buyer-Intent Action Plan (2026-12-11)
 
 ### Phase 1: Title/Meta Rewrites (6 pages) - COMPLETE (14a947c, 2026-12-11)
 - [x] Mattress page — title: "Mattress & Box Spring Removal Oahu | Pearl City, Kaneohe, Kailua"; meta: add town names + "box spring"
