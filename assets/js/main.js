@@ -90,13 +90,18 @@
       var item   = question.closest('.faq-item');
       var isOpen = item.classList.contains('open');
 
-      /* Close all open items */
+      /* Close all open items and reset their aria-expanded */
       document.querySelectorAll('.faq-item.open').forEach(function (openItem) {
-        if (openItem !== item) openItem.classList.remove('open');
+        if (openItem !== item) {
+          openItem.classList.remove('open');
+          var q = openItem.querySelector('.faq-question');
+          if (q) q.setAttribute('aria-expanded', 'false');
+        }
       });
 
-      /* Toggle current */
+      /* Toggle current and sync aria-expanded */
       item.classList.toggle('open', !isOpen);
+      question.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
     });
   });
 
