@@ -1618,6 +1618,32 @@ textarea.form-control {
 
 .footer-email:hover { color: var(--c-accent); }
 
+.footer-social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.footer-social a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background: rgba(255,255,255,0.08);
+  color: rgba(255,255,255,0.65);
+  text-decoration: none;
+  flex-shrink: 0;
+  transition: background 0.2s, color 0.2s;
+}
+
+.footer-social a:hover {
+  background: var(--c-accent);
+  color: #fff;
+}
+
 .footer-col h4 {
   font-family: var(--ff-display);
   font-size: 0.72rem;
